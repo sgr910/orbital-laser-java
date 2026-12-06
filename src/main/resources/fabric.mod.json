@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "orbital",
+	"version": "${version}",
+	"name": "Orbital Laser",
+	"description": "Stink-O's Orbital Laser on Minecraft Java Edition: the original mod (v0.5.16), compiled to WebAssembly and run unchanged, with Fabric playing the part of Horizon.",
+	"authors": [
+		"Stink-O (Orbital Laser)"
+	],
+	"contributors": [
+		"Ramingen (the first Fabric port, whose build and shader tools this builds on)"
+	],
+	"contact": {
+		"sources": "https://github.com/Stink-O/orbital-laser"
+	},
+	"license": "MIT",
+	"icon": "assets/orbital/textures/item/laser_designator.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"dev.orbital.OrbitalMod"
+		],
+		"client": [
+			"dev.orbital.client.OrbitalClient"
+		]
+	},
+	"mixins": [
+		"orbital.mixins.json",
+		{
+			"config": "orbital.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
